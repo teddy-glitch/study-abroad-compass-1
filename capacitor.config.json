@@ -1,0 +1,15 @@
+{
+  "appId": "com.studyabroadcompass.app",
+  "appName": "Study Abroad Compass",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https",
+    "iosScheme": "https"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1800,
+      "backgroundColor": "#070913"
+    }
+  }
+}

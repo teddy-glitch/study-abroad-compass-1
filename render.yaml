@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: study-abroad-compass
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 22.16.0
+      - key: AUTH_SECRET
+        generateValue: true

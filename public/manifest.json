@@ -1,0 +1,18 @@
+{
+  "name": "Study Abroad Compass",
+  "short_name": "Compass",
+  "description": "Free, honest AI-powered study abroad consultancy for students and families.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070913",
+  "theme_color": "#070913",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/compass-logo.jpg",
+      "sizes": "1254x1254",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+node_modules/
+dist/
+uploads/*
+!uploads/.gitkeep
+database/*.db
+database/*.db-shm
+database/*.db-wal
+.env
+*.log
+presentation_media/
+*.pptx
+node serverindex.js.txt
